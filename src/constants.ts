@@ -5,7 +5,7 @@
 
 import { Project, Experience, Education, Certification, Badge, DigitalCertificate } from './types';
 
-export const RESUME_URL = "https://drive.google.com/file/d/12tHIKBmy3n1UNQyfNbY_TfBLP03UJIVk/view?usp=sharing";
+export const RESUME_URL = "https://drive.google.com/file/d/1F0zRKf1X2QjsBlTFvOxS5hlXY8z_KLj_/view?usp=sharing";
 import edulmsImage from './images/edulms.png';
 import edulms2 from './images/edulms2.png';
 import edulms3 from './images/edulms3.png';
